@@ -1,0 +1,18 @@
+.btn{
+    background:#1677ff;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.btn:hover{
+    background:#0056d2;
+}
+
+.btn:disabled{
+    background:gray;
+    cursor:not-allowed;
+}
